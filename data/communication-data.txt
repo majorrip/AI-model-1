@@ -1,0 +1,425 @@
+News & Announcements
+The News & Announcements page helps users broadcast notices in the system. 
+
+From the left panel of the Dashboard, click on Communication and then on the News & Announcements link. 
+Here, users will be able to Create, View, Edit, and Delete news and announcements posts.
+
+
+The current news & announcements posts will be shown on the Start Page of the Dashboard.
+
+
+--------------------------------------------------------------------------------------------------------------
+Post News
+
+The News & Announcements page helps users broadcast notices in the system. 
+
+From the left panel of the Dashboard, click on Communication and then on the News & Announcements link. 
+Here, users will be able to Create, View, Edit, and Delete news and announcements posts.
+
+
+The current news & announcements posts will be shown on the Start Page of the Dashboard.
+
+
+
+-----------------------------------------------------------------------------------------------------------------
+
+View, Edit and Delete News
+Open in portal
+Administrators can post News & Announcements in the Orbund System. Users will be able to view these posts on the Start Page of the Dashboard. In this guide, we will learn how to View, Edit and Delete news.
+
+
+Viewing, Editing and Deleting News
+To locate the News & Announcements page:
+
+From the left panel of the Dashboard, click on Communication, and then click on News & Announcements.
+The News page will appear. 
+From this page, click on the desired news Title  to View, Edit or Delete the news.
+
+
+The Edit News page will appear.
+
+
+Now, After making necessary changes click on the Save button to save the changes. Or, to delete the news, click on the Delete button.
+
+
+-------------------------------------------------------------------------------------------------------------------------
+
+Instant Alerts
+Open in portal
+The Instant Alert feature allows users to send Emails, SMS (text messages), and Phone alerts from the Orbund system. Administrators, Instructors, and Staff (if given access) can use the instant alert system.
+To locate the Instant Alerts page:
+
+From the left panel of the Dashboard, click on Communication and then on the Instant Alerts link. 
+The Instant Alerts page will appear.
+The Alerts that are on this page are alerts that are saved when they were being created. To learn more about Create Alert.
+Use the Alert Type drop-down menu to view other types of alerts.
+The administrators will find the columns Subject, Date Last Updated, and Date Created.
+The Subject column has all the Titles of the Alerts.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Create New Alert
+Open in portal
+Instant Alerts can be sent via SMS and Emails directly to Students, Instructors, Staff, Contacts and User Groups. This guide will show how to Create New Alert.
+Video Tutorial:
+
+
+
+Table of Content:
+
+Locating the New Alert page
+Functions of the New Alert page
+1. Locating the New Alert page
+From the left panel of the Dashboard, click on Communication and then on Instant Alerts.Creating New Alert 1
+
+Now, from the Right Panel links of the Instant Alerts page, click on the New Alert link.
+The New Alert page will appear. 
+2. Creating a New Alert page
+From the right side links click on the New Alert link.
+This will open the New Alert Page. Here Administrators can create new alerts and send them to Students, Instructor, Staff, Contacts, Groups, and Classes.Creating 
+
+Note,All emails allow recipients to unsubscribe. All phone numbers must include the area code. Learn more about How To Unsubscribe/Resubscribe To Emails.
+
+3. Functions of the New Alert page
+To: Users will be able to add Students, Instructors, Staff, Contacts, Groups and/or Classes as recipients by clicking on the respective buttons. 
+For instance, click on the Add Students button to add specific students to send the Alert.
+From the Select Students tab, select one or multiple students using the various search parameters.
+After selecting the students, click on the Add button and then on the Close button to close the pop-up window.Creating 
+Note
+The Users to be sent the alerts need to be checked along with their email. You can check the names related to the users under Relations column to also send them alerts.
+Administrators may also add users' personal email addresses for sending alerts. 
+The Personal Email Address of users is a Custom Field that needs to be created from the user records. The required format of the field consists of Field Name as "PERSONAL_EMAIL" and Data Type as "Text". Learn more about adding custom fields.
+To remove students, select the name of the student, and then click on the Remove button.Creating 
+Note
+The Add Groups button allows users to add one or multiple groups as recipients. These groups are created via Email Groups. Learn more about Email Group
+Now, select whether to send the Alert via Email and/or SMS. 
+SMS: If SMS is selected, Credits will be applied per SMS and the options for rich text editing will be removed. 
+Each SMS is limited to 160 characters for 1 credit. However, more than 160 characters can be added using extra Credits.
+Learn more about Purchasing Credits.
+Email: If Email option is selected, additional fields will appear.
+Sender Name: Type the name of the Sender. By default, the Administrator Name from Account & Profile is used.
+Sender Email: Enter the Email of the Sender. This field will be visible if the SMTP Server is configured in Account & Profile. Learn more about SMTP Server Setup.
+Reply-To: If the recipient replies to the email, it will be sent to the users specified in the Reply-To field, along with the sender.
+CC: Users specified in the CC field, will receive a copy of this Email.
+Available Credits: The Available Credits for Emails are unlimited by default.
+Include mass email opt-out: This option can be selected according to user preferences. All recipients will receive the email, regardless of their subscription status. Learn more about Including mass email opt-out.Creating New Alert 6
+Alert Type: Select an Alert Type from the drop-down list.
+Subject: Enter an appropriate Subject for the Alert.
+Message Text: Enter the content of the message in the Message Text area. Users may use the rich text editor options available in here to edit the message. Users may also use Supported Tags in this area to make the message customized for each recipient. However, for only SMS type alert the rich text editor will be unavailable.Creating New Alert 7
+Supported Tags: A list of Supported Tags are available in the New Alert page.
+Custom fields created in the user records will also be listed here. Custom field tags from the Student, Contact, Staff, and Instructor Records are preceded by $, #, &, and @ respectively.
+If these tags are used in the Message Text, recipients would see information specific to them in the place where tags have been used. For example, when the tag [SCHOOLNAME] is used, each recipient would see their school name in the place where this tag has been used.
+Tags are helpful while sending a message to multiple recipients or creating a generic message template to be reused later.
+Creating 
+Attach File: If needed, users can click on the Attach File button to attach files with the Alert.
+Save Template: Selecting this check-box will save the template for future usage.
+Save copy in correspondence folder: Selecting this check-box, will save a copy of the alert in the correspondence folder of the student. To access the correspondence folder, Go to: Students > Students Records > 'Right Panel Links' > Correspondence.
+To send the Alert later, click on the Save button to save the alert.
+Note
+In the Staff portal, there will be an additional "Shared" checkbox that allows staff to share alerts with other staff members besides those assigned to "To".
+Finally, click on the Send button on the New Alert page.
+The Alert will be sent and the Alert Report page will appear. 
+
+--------------------------------------------------------------------------------------------------------------------
+
+View, Resend and Delete Sent Alerts
+Open in portal
+Instant Alerts can be sent via SMS and Emails directly to Students, Instructors, Staff, Contacts and User Groups. This guide shows how to View, Resend and Delete sent alerts.
+
+
+Table of Contents:
+Locating the Instant Alerts
+View, Resend and Delete Alerts 
+1. Locating the Instant Alerts
+From the left panel of the Dashboard, click on Communication and then on the Instant Alerts link.
+The Instant Alerts page will appear.View, 
+2. View, Resend and Delete Alerts
+From the Alert Type drop-down list, select a list of sent alerts.
+A list will appear according to the selected Alert Type. 
+The Subject column shows the subject of the alert while the Date Created column displays the creation date of the alert.
+To view an Alert, click on a Subject. 
+The View Alert page will appear.View, 
+From this page, users will be able to edit the Alert information.  
+Select the recipients. Learn more about adding recipients.
+Finally, re-send the Alert using the Send button. 
+To re-send the Alert later, click on the Save button to save the changes.View, 
+To delete the Alert, click on the Delete button. 
+The Message pop-up window will appear.
+Click on the Yes button to delete the Alert or Cancel button to cancel the process.
+
+------------------------------------------------------------------------------------------------------------------------------------------
+Alert Reports
+The Alert Reports feature allows users to View or Delete the sent alerts. In this guide, we will learn about Alert Reports.
+
+Table of Contents:
+
+Locating the Alert Reports page
+View or Delete Alert Reports
+
+1. Locating the Alert Reports page
+From the left panel of the Dashboard, click on Communication and then click on the Instant Alerts link.
+The Alerts Sent page will appear.
+From the right panel links of this page, click on the Alert Reports link.
+The Alert Reports page will appear.
+2. View or Delete Alert Reports
+From the Alert Reports page, select the Alert Type from the drop-down menu available at the top.
+A list of sent alerts will appear for the selected Alert Type.
+This report consists of multiple columns:
+Date: Shows the date when the alert was sent.
+Subject: Displays the subject of the alert.
+Emails: Shows the number of times the alert was sent via email.
+SMS Messages: Displays the number of times the alert was sent via SMS.
+Now, click on a subject to view the Alert Report for that particular alert.
+The Alert Report page will appear.
+The Alert Report will show the subject of the alert, whether the alert was sent via SMS or Email, and the list of recipients to whom the alert was sent.
+To delete the Alert Report, click on the Delete button at the bottom.
+The "Message" pop-up window will appear.
+Click on the Yes button to delete the Alert or the Cancel button to cancel the process.
+
+-----------------------------------------------------------------------------------------------------------------
+
+Groups
+Open in portal
+Groups are used to send alerts/messages, as well as print templates, reports, and labels for multiple recipients at a time. This guide shows how to create, edit, and delete groups.
+
+Table of Contents:
+
+Locating the Groups page
+Creating the Groups
+Editing or Deleting Groups
+
+
+1. Locating the Groups Page
+From the left panel of the Dashboard, click on Communication and then on the Instant Alerts link. 
+The Alerts Sent page will appear.
+Now, from the Right Panel links on this page, click on the Groups link.
+The Groups page will appear.Groups 1
+2. Creating the Groups
+On the Groups page, previously created groups will appear under the Group Name section.
+Now, from the Right Panel links on this page, click on the New Group link.
+The Add Group page will appear.
+Enter a group name in the Group Name field.
+To add Students, Instructors, Staff, and/or Contacts as Recipients for the Group, click on the respective buttons.
+For instance, click on the "Add Students" button to add students.
+After selecting the students, click on the Add button and then on the Close button to close the window.
+The recipients will be added to the Group.
+Finally, click on the "Submit" button to save the group.
+Note
+To remove recipients, select the name(s) from the list and then click on the "Remove" button.
+
+3. Editing or Deleting Groups
+To edit or delete groups, click on the desired group name from the Groups page.
+From here, users can add or remove recipients as necessary.
+Then click on the "Submit" button to update the group, or on the "Delete" button to delete the group.
+Note
+Users can add a Group as a recipient from Instant Alerts, Printing, Messages etc.
+
+-----------------------------------------------------------------------------------------------------------------------
+
+Auto Alerts
+The Instant Alert feature gives users the functionality to send Emails, SMS (text messages), and Phone alerts from the Orbund system. Administrators, Instructors, and Staff (if given access) can use the instant alert system. This guide shows how to set Auto Alerts.
+Video Tutorial:
+
+
+
+Table of Contents:
+
+Locating Auto Alerts
+Creating a New Auto Alert
+Viewing or Editing Auto Alerts
+Deleting or De-activating Auto Alerts
+
+
+1. Locating Auto Alerts
+From the left panel of the Dashboard, click on Communication and then on the Instant Alerts link. 
+The Instant Alerts page will appear.
+Now, from the Right Panel of the Instant Alerts page, click on the Auto Alerts link.
+The Auto Alerts page will appear.
+
+2. Creating a New Auto Alert
+From the Auto Alerts page, click on the New Auto Alert link available in the right panel to create a New Auto Alert.
+The New Auto Alert page will appear.
+Enter the appropriate information in the following fields:
+Alert Name: Enter an Alert name. This will appear on the Auto Alerts page. 
+Alert: Select the alert type from the drop-down list. Alerts created by the Create New Alert feature will appear here. Learn more about Creating New Alert.
+Enter the Sender Name and Email in the respective fields. The Auto Alerts will be sent to the entered email address.
+Reply-To: Send a reply to an individual(s) using this field.
+CC: Send a copy of the alert to Instructors, Staffs or Contacts using this field. Use the Remove button to remove one or more participants.
+Query: Write the SQL query that will return the ID and the email address of the recipient.
+Select the Email and/or SMS checkboxes to specify whether the alert should be sent via email and/or SMS. If SMS is selected, then the alert message cannot be any longer than 160 characters.
+Select the Include mass email opt-out checkbox to send the alert to the users who have opted out of the email service.
+Frequency: Select the frequency as Daily, Weekly, Monthly, or Yearly. Different sets of options will appear depending on the selected frequency type. Select the Time from the "Time" drop-down list to determine when the alert message should be sent.  
+Starts On and Ends: Select a start date for the auto-alert. Users will be able to select Never, or a specific End Date for the alert to end.
+Summary: Summarizes the selected options.
+Authorization Code: An authorization code is required to save the auto-alert. Users will need to contact the Orbund administrators for the authorization code. 
+If the "Save copy in correspondence folder and track delivery" check-box is selected, a copy of the sent alert will be saved in the correspondence folder (Go to: Students > Students Records > Right Panel > Correspondence).
+Click on the Save button to save the alert.
+Note
+All emails allow recipients to unsubscribe. 
+All phone numbers must include an area code. 
+If the intended recipient's cell phone number is available, then that number will be dialed for a phone alert. If the home phone number is available, it will be used. 
+Work phone numbers will not be dialed.
+3. Viewing or Editing Auto Alerts
+From the Auto Alerts page, click on the Alert Name to view or edit the auto alert.
+The Edit Auto Alert page will appear.
+After editing the Auto Alert click on the Save button to save the changes. An Authorization Code is required to perform this action.
+To send a test alert message, click on the Test button. It will open the Test Info pop-up window.
+Click on the Test button in the Test Info window to send the test message. An Authorization Code is required to perform this action.
+4. Deleting or De-activating Auto Alerts
+From the Auto Alerts page, click on the Alert Name to view an existing auto alert.
+Select the status of the alert from the Status drop-down menu. 
+Select Inactive to deactivate the auto-alert or Deleted to delete it.
+Finally, click on the Save button to save the changes.
+
+
+-----------------------------------------------------------------------------------------------------------------------------
+
+Purchase SMS Credits
+Sending text messages (SMS) from the Orbund System requires "Credits". Each SMS sent costs one Credit. Administrators/Staff can purchase Credits through the Orbund system using a Credit Card.
+
+
+Purchasing SMS Credits
+From the Dashboard, click on Communication and then click on Instant Alerts.
+From the Right Panel of the Instant Alerts page, click on the Purchase SMS Credits link.
+The Purchase SMS Credits page will appear.
+Enter the following details:
+Amount: Choose the amount of credits to buy. The cost of Credits is $0.02 per Alert Credit.
+Credit Card Information: Enter a valid credit card information.
+Click on Submit Payment.
+After a successful payment, a pop-up will indicate that the transaction was completed successfully. Click Ok to Continue.
+The purchased credits will be added to the existing available credits.
+To view the Available Credits, go to: Communication > Instant Alerts > New Alert/Edit Alert.
+The transaction could fail for a variety of reasons. Invalid credit card information, for example. A pop-up will display the reason for the failure.
+Credits bought through Orbund can only be used in a One-Way Messaging service. Messages can only be sent from the Orbund System. Each message sent costs one credit.
+Messages cannot be received in the Orbund System.
+For a two-way messaging service, a Twilio Integration is required. If Twilio is integrated, the "Available Credits" label is hidden.
+Learn more about Twilio Integration.
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+Messages
+The Messages feature allows users to communicate among themselves. Students can send a message to Instructors, Staff, Administrators, Other students, Contacts, Groups and vice versa. In this guide, we will learn how to use the Messages feature.
+
+1. Locating the Messages Feature  
+From the left panel of the Dashboard, click on Communication and then on Messages.
+The Messages page will appear.
+Administrators can use the Folder drop-down menu to view different folders. For example, Inbox, Sent, Spam, Important, Trash, etc.
+By default, Inbox is selected. Learn more about the Message Folder Options.
+Administrators can also search for messages by simply typing the message on the Search box.        
+
+
+2. Enabling the Messages Dashboard Widget
+New unread messages appear in the dashboard by enabling the Messages Dashboard Widget.
+After logging-in to your account, click on the Pencil Icon from the right panel of the Dashboard. A pop-up window will appear.
+Select the Messages Dashboard Widget from the list and click on the Save button. 
+From now on, the selected Messages widget will appear on the Dashboard.
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+
+Creating/Viewing Messages
+
+The Messages feature allows users to communicate among themselves. This guide shows how to create, send and view messages.
+
+
+1. Creating a New Message
+From the left panel of the Dashboard, click on Communication and then on the Messages link.
+The Messages page will appear.
+Now, click on the New Message link from the Right Panel of the Dashboard.
+The New Message page will appear.
+
+
+Enter the following information:
+To: Using the buttons available at the top, add Students, Instructors, Staff, Contacts, and/or Groups as recipients of the message.
+Subject: Enter a subject for the message.
+Message Body: In the body area, write the message you want to send to the recipient.
+Upload File: You will be able to attach files to the message using the Upload File button.
+Click on the Send Message button to send the message.
+Note
+If the message is sent successfully, the following pop-up will appear.
+2. Viewing Messages
+From the left panel of the dashboard, click on Communication and then on the Messages link. It will open the Messages page. 
+Select the folder you'd like to view from the drop-down list available at the top. i.e. Sent.
+The Sent messages will appear in this page. 
+Users can also use the search bar to search for a particular message.
+Click on the Message title to open the message.
+
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+
+Reply, Forward and Delete Messages
+
+The Messages feature allows users to communicate among themselves. This guide shows how to Reply, Forward, and Delete messages.
+
+To locate messages-
+
+From the left panel of the dashboard, click on Communication and then on the Messages link. It will open the Messages page. 
+Select a folder from the top to see the messages of that folder. The Inbox folder is selected by default.
+Click on the Message title to open a message.
+You can use the Next or Previous buttons to go to the next or previous messages respectively.
+The following actions can be performed from this page: 
+Replying to Messages
+Forwarding Messages
+Deleting Messages
+Moving Messages to Trash
+1. Replying to Messages
+Write a response to the message and click on the Reply button to reply.
+2. Forwarding Messages
+Click on the Forward button to forward the message to new recipients.
+The option to Add Recipients will appear after clicking on the Froward button.
+Select Students, Instructors, Staff, Contacts, and/or Groups as recipients using the buttons available at the top.
+You will need to select the message which you want to forward. If there are multiple messages in a thread, only selected messages will be forwarded. 
+After selecting messages and recipients, click on the Send Message button to forward the message.
+Adding a Recipient to the conversation 
+
+Use the Add Recipient button if you are trying to add more recipients to a message thread instead of forwarding it to a new set of recipients.
+After adding the recipients, you can also attach your own reply in the text area. After that click on the Send Message button.
+3. Deleting Messages
+Select the message or messages you want to delete and click on the Delete button.
+A confirmation message will appear. Click on Yes to delete the message. 
+This action can not be Undone. The message will be Deleted Permanently.
+To delete a particular message, click on the Message title to open a message.
+Then click on the Delete button to permanently delete the message.
+
+A confirmation message will appear. Click on Yes to delete the message. 
+
+Note
+Deleting a Message is different from Moving a Message to Trash. Deleted messages are not retrievable. Messages moved to the Trash folder can be retrieved.
+4. Moving Messages to Trash
+Moving messages to the Trash is also useful if users want to store unwanted messages in a separate folder instead of deleting them permanently. 
+
+To move a message to the Trash-
+
+Select the message you want to move to trash.
+Select the Trash folder from the "Move to" drop-down list. 
+Click on the Move button to move the selected message.
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Message Folder Options
+
+The Messages feature allows users to communicate among themselves. In this guide, we will learn how to manage the Message Folder Options.
+
+1. Opening Message Page  
+From the left panel of the Dashboard click on the Communication and then on Messages. 
+The Messages page will appear.
+
+2. Create, Rename and Remove Folders
+Click on the Plus icon (+), it will open the Add/Edit Folder page.
+Adding New Folders:
+Click on the Add button, the Add Folder window will appear. 
+Enter the folder name and click on the Add button. 
+The Folder will be added to Folder Types. Now, click on the Submit button to save the changes.
+Renaming Folders:
+Select the Folder name and click on the Edit button. The Edit Folder window will open.
+Now, rename the folder and click on the Update button.  
+The new Folder name will appear under Folder Types. Now, click on the Submit button to save the changes.
+Removing Folders:
+Select the Folder name and click on the Remove button. The folder will be removed.
+Click on the Submit button to save the changes.
+Moving messages from one folder to another:
+Select the Folder from where you want to move a message. For instance, here the inbox folder has been selected.
+Select the message(s) you want to move.
+Now, from the Move to drop-down list, select the destination folder. 
+Then, click on the Move button and the Message will be moved to the destination folder.

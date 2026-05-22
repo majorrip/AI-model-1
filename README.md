@@ -55,11 +55,9 @@ python src/train.py --epochs 20 --batch_size 32
 3. Evaluate the Results:
 
 📊 Preliminary Results & Learnings
-Performance: .
-
-Key Takeaway: 
+* Performance: The baseline model achieved ...
+* Key Takeaway: 
 
 🔮 Next Steps
-Experiment with hyperparameter tuning to improve the baseline metric.
-
-Transition from this static model to a more complex architecture (e.g., integrating attention mechanisms or deep learning frameworks).
+* Experiment with hyperparameter tuning to improve the baseline metric.
+* Transition from this static model to a more complex architecture (e.g., integrating attention mechanisms or deep learning frameworks).

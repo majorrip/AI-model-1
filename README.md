@@ -7,12 +7,12 @@
 ## 📌 Project Overview
 **AI-model-1** is a foundational machine learning experiment designed to establish a baseline understanding of model architecture, data pipelines, and evaluation metrics. 
 
-This repository documents the end-to-end lifecycle of training an AI model to solve a specific problem—[Insert Problem Here, e.g., classify images, predict housing prices, or cluster customer data]. It serves as a building block for future, more complex Machine Learning Systems (MLSys) research.
+This repository documents the end-to-end lifecycle of training an AI model to solve a specific problem I wanted it to run an AI system to retreive documentation of a SaaS software. It serves as a building block for future, more complex Machine Learning Systems (MLSys) research.
 
 ## 🎯 Objectives
 * Implement a robust data preprocessing and feature extraction pipeline.
-* Train a baseline [Insert Model Type, e.g., Neural Network / Random Forest] to establish initial performance metrics.
-* Evaluate the model using standard metrics [e.g., Accuracy, F1-Score, Mean Squared Error] to identify areas for optimization.
+* Train a baseline Neural Network to establish initial performance metrics.
+* Evaluate the model using standard metrics Accuracy, F1-Score, Mean Squared Error to identify areas for optimization.
 
 ## 📁 Repository Structure
 ```text

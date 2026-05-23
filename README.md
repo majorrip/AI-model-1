@@ -31,7 +31,7 @@ AI-model-1/
 🛠️ Environment Setup
 *Clone the repository:
 ```Bash
-git clone [https://github.com/majorrip/AI-model-1.git](https://github.com/majorrip/AI-model-1.git)
+git clone https://github.com/majorrip/AI-model-1.git
 cd AI-model-1
 ```
 *Create a virtual environment (Recommended):

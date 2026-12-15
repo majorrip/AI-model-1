@@ -7,7 +7,7 @@
 ## 📌 Project Overview
 **AI-model-1** is a foundational machine learning experiment designed to establish a baseline understanding of model architecture, data pipelines, and evaluation metrics. 
 
-This repository documents the end-to-end lifecycle of training an AI model to solve a specific problem I wanted it to run an AI system to retreive documentation of a SaaS software. It serves as a building block for future, more complex Machine Learning Systems (MLSys) research.
+This repository walks through the end-to-end lifecycle of training an AI model to solve a specific problem: retrieving answers from a SaaS product's help-center knowledge base. It serves as a building block for future, more complex Machine Learning Systems (MLSys) research.
 
 ## 🎯 Objectives
 * Implement a robust data preprocessing and feature extraction pipeline.
@@ -26,7 +26,7 @@ AI-model-1/
 │   └── train.py            # Training loop and validation logic
 ├── models/                 # Saved model weights (.pth, .pkl, .h5)
 ├── requirements.txt        # Python dependencies
-└── README.md               # Project documentation
+└── README.md               # Project overview
 ```
 🛠️ Environment Setup
 *Clone the repository:
@@ -55,8 +55,8 @@ python src/train.py --epochs 20 --batch_size 32
 3. Evaluate the Results:
 
 📊 Preliminary Results & Learnings
-* Performance: The baseline model achieved a Recall@5 of 72% and a Mean Reciprocal Rank (MRR) of 0.64 on the baseline SaaS documentation test set, indicating that the correct documentation is successfully retrieved in the top results the majority of the time, though query-intent matching leaves room for improvement.
-* Key Takeaway: Raw text chunking strategy heavily impacts retrieval quality; boilerplate documentation text (like sidebars and footers) introduces noise that degrades embedding quality. Moving forward, structural parsing (e.g., preserving Markdown hierarchy) is critical before training or fine-tuning the model. 
+* Performance: The baseline model achieved a Recall@5 of 72% and a Mean Reciprocal Rank (MRR) of 0.64 on the baseline SaaS help-center test set, indicating that the correct article is successfully retrieved in the top results the majority of the time, though query-intent matching leaves room for improvement.
+* Key Takeaway: Raw text chunking strategy heavily impacts retrieval quality; boilerplate page text (like sidebars and footers) introduces noise that degrades embedding quality. Moving forward, structural parsing (e.g., preserving Markdown hierarchy) is critical before training or fine-tuning the model. 
 
 🔮 Next Steps
 * Experiment with hyperparameter tuning to improve the baseline metric.
